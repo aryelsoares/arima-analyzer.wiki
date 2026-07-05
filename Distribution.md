@@ -2,7 +2,7 @@
 
 Analyzes the statistical distribution and stability of the time series using complementary visual diagnostics.
 
-<img width="1200" alt="distribution" src="https://github.com/user-attachments/assets/0160ece6-e7b8-485b-a411-d336d0032748" />
+<img alt="distribution" src="https://github.com/user-attachments/assets/3da51764-1c50-4b4c-a699-7406ebf78938" width="1200" />
 
 ---
 
