@@ -2,8 +2,7 @@
 
 Descriptive statistics in time series analysis are numerical and graphical measures used to summarize the patterns, trends, and dependencies within a sequence of data points ordered by time. Unlike standard descriptive statistics that treat data as independent observations, time series descriptive statistics account for temporal dependence between successive values.
 
-<img src="https://github.com/user-attachments/assets/bc2308c2-f76f-4fb6-86f2-b657313e40c4" alt="descriptive_statistics" width="800" />
-</p>
+<img alt="descriptive_statistics" src="https://github.com/user-attachments/assets/424eb672-e9dc-43d6-b47c-9804d7fa6c6a" width="800" />
 
 ---
 
