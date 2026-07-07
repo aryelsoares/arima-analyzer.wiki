@@ -10,7 +10,7 @@ Descriptive statistics in time series analysis are numerical and graphical measu
 * **N**: Total number of observations in the time series. (Sample Size)
 * **Mean**: Arithmetic average of the values. Sensitive to extreme values.
 * **Median**: Middle value of the ordered series. More robust than the mean in the presence of outliers.
-* **Fashion**: Most frequently occurring value. May be undefined or non-informative for continuous data.
+* **Mode**: Most frequently occurring value. May be undefined or non-informative for continuous data.
 * **Deviation**: Measures the dispersion of values around the mean. High values indicate greater variability.
 * **Min**: Smallest observed value in the series.
 * **Max**: Largest observed value in the series.
